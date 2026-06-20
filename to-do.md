@@ -10,7 +10,7 @@ This list represents inital goals of a simple enough project. It does not really
     - [ ] Help commands
 
 - [ ] Create a Character Class with:
-    - 6 Stats
+    - 3 Stats
     - Name
     - HP
     - Attack Weapon (method)

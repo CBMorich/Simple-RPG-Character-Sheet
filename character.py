@@ -8,9 +8,9 @@ class Character:
 
     # Fuction to show HP
     def show_hit_points(self):
-        return f"{self.name} has {self.hit_points} remaining"
+        return f"{self.name} has {self.hit_points} remaining Hit Points"
 
 # Test
 # Instantiate a Character
 test_character = Character("Bilbo", 10)
-print(test_character.show_hit_points)
+print(test_character.show_hit_points())
