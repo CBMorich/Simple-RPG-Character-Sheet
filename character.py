@@ -26,7 +26,7 @@ class Character:
     def show_stats(self):
         return f"{self.name}'s base stats are: \n{self.charisma_stat} = Charisma\n{self.physical_stat} = Physical\n{self.wisdom_stat} = Wisdom"
 
-    # test-modifiers
+    # show modifiers
     def show_modifiers(self):
         return f"{self.name}'s Modifiers are:\nCHA = {self.charisma_modifier}\nPHYS = {self.physical_modifier}\nWIS = {self.wisdom_modifier}"
 
@@ -36,4 +36,3 @@ test_character = Character("Bilbo", 18, 12, 13, 10)
 print(test_character.show_hit_points())
 print(test_character.show_stats())
 print(test_character.show_modifiers())
-
