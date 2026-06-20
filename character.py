@@ -7,7 +7,9 @@ class Character:
         self.hit_points = hit_points
         self.stats = stats
 
-    # Fuction to show name and HP
-    def description(self):
+    # Fuction to show HP
+    def show_hit_points(self):
         return f"Name = {self.name}, HP = {self.hit_points}"
+
+# Test
 
